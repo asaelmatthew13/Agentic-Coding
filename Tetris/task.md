@@ -1,0 +1,9 @@
+- [x] Create `index.html` structure
+- [x] Implement `style.css` with neon theme
+- [x] Implement `game.js` core logic
+    - [x] Tetromino definitions and movement
+    - [x] Collision detection and line clearing
+    - [x] Next piece preview
+    - [x] Hard drop
+    - [x] Sound effects (Web Audio API)
+- [x] Final polishing and verification
